@@ -4,7 +4,7 @@ React Native & Full Stack Developer from Spain. For 4+ years I've built mobile &
 
 #### 🚀 What I'm building
 
-- **[Klubero](https://klubero.com)**: a platform to run sports clubs.
+- **[Klubero](https://klubero.com)**: a platform to run sports clubs, with fee collection and built-in AI.
 - 🚧 **Tickevo**: event ticketing with blockchain under the hood.
 
 #### 💼 Where I've worked
