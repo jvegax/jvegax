@@ -9,6 +9,6 @@ React Native & Full Stack Developer from Spain. For 4+ years I've built mobile &
 
 #### 💼 Where I've worked
 
-- **[agap2](https://agap2.com/)** | React Native & Full Stack | Nov 2025 – now
-- **[be beyond](https://www.bebeyond.es/)** | React Native | 2024 – 2025
-- **[Z1](https://www.z1.digital/)** | React Native | 2022 – 2024
+- **[agap2](https://agap2.com/)** | Nov 2025 – now
+- **[be beyond](https://www.bebeyond.es/)** | 2024 – 2025
+- **[Z1](https://www.z1.digital/)** | 2022 – 2024
